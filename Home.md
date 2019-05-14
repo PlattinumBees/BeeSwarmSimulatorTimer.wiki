@@ -1,3 +1,3 @@
 Welcome to the BeeSwarmSimulatorTimer wiki!
 
-![](https://ibb.co/g4CjjrH)
+![](http://i67.tinypic.com/34qtk69.png)
